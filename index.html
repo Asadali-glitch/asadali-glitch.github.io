@@ -1,97 +1,111 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SafeGuard Insurance - Home</title>
 <meta name="aa2947c1fbc67ebea444826210d28c1e6db35c17" content="aa2947c1fbc67ebea444826210d28c1e6db35c17" />
 <meta name="clckd" content="1fa9086d2cfeab8a0d7a8896f0e51599" />
+<meta name="description" content="Compare auto, health, life and home insurance plans and see an example monthly price in seconds.">
 <link rel="stylesheet" href="style.css">
 <style>
 *{box-sizing:border-box}
+:root{--b:#1a73e8;--bd:#e3e8ef;--mut:#5b6573;--bg:#f6f8fb}
 .x-wrap{max-width:1240px;margin:0 auto;padding:0 12px}
 .x-cols{display:flex;gap:16px;justify-content:center;align-items:flex-start}
 .x-rail{display:none;width:160px;flex:0 0 160px;position:sticky;top:12px;text-align:center;padding-top:14px}
 .x-main{flex:1 1 0;min-width:0;max-width:960px}
 @media(min-width:1100px){.x-rail{display:block}}
 .x-ad{text-align:center;margin:14px auto;overflow:hidden}
+.x-off{height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important;visibility:hidden!important}
+.x-rail.x-off{width:0!important;flex:0 0 0!important}
 .x-lab{display:block;color:#8a8f98;font:11px/1.2 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
 .x-hero{display:flex;gap:24px;align-items:center;background:linear-gradient(135deg,#eaf2ff,#f6fbff);border-radius:14px;padding:28px;margin:12px 0}
 .x-hero h1{margin:0 0 10px;font-size:34px;line-height:1.15}
 .x-hero p{margin:0 0 16px;color:#44505f}
 .x-hero img{width:240px;max-width:36%;height:auto}
-.x-btn{display:inline-block;padding:12px 22px;border-radius:8px;background:#1a73e8;color:#fff;text-decoration:none;font-weight:600}
-.x-btn.alt{background:#fff;color:#1a73e8;border:1px solid #1a73e8;margin-left:8px}
+.x-btn{display:inline-block;padding:12px 22px;border-radius:8px;background:var(--b);color:#fff;text-decoration:none;font-weight:600;border:0;cursor:pointer;font-size:15px}
+.x-btn.alt{background:#fff;color:var(--b);border:1px solid var(--b);margin-left:8px}
+.x-trust{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:13px;color:var(--mut)}
 .x-h2{margin:28px 0 12px;font-size:24px}
+.x-sp2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:12px 0}
+.x-sp{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px dashed #cfd6e0;border-radius:12px;padding:12px 14px;text-align:left}
+.x-sp .t{font:11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8a8f98}
+.x-sp b{font-size:15px}
+.x-sp small{color:var(--mut)}
+.x-sp a{align-self:flex-start;display:inline-block;margin-top:4px;padding:9px 16px;border:1px solid var(--b);border-radius:6px;color:var(--b);text-decoration:none;font-weight:600;font-size:14px}
+.x-est{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:18px}
+.x-est .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:14px}
+.x-est label{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+.x-est select{width:100%;padding:10px;border:1px solid #cfd6e0;border-radius:8px;background:#fff;font-size:15px}
+.x-out{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:var(--bg);border-radius:10px;padding:12px 16px}
+.x-price{font-size:32px;font-weight:700;color:var(--b)}
+.x-note{font-size:12px;color:#8a8f98;margin:8px 0 0}
 .x-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-.x-card{background:#fff;border:1px solid #e3e8ef;border-radius:12px;padding:14px;text-align:center}
+.x-card{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:14px;text-align:center}
 .x-card img{width:90px;height:auto}
 .x-card h3{margin:8px 0 6px}
-.x-card p{margin:0 0 8px;color:#5b6573;font-size:14px}
-.x-card a.more{color:#1a73e8;text-decoration:none;font-weight:600;font-size:14px}
+.x-card p{margin:0 0 8px;color:var(--mut);font-size:14px}
+.x-card a.more{color:var(--b);text-decoration:none;font-weight:600;font-size:14px}
+.x-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.x-tab{padding:8px 18px;border:1px solid var(--bd);background:#fff;border-radius:999px;cursor:pointer;font:600 14px Arial,sans-serif;color:#33404f}
+.x-tab.on{background:var(--b);border-color:var(--b);color:#fff}
+.x-pane{display:none;background:#fff;border:1px solid var(--bd);border-radius:12px;padding:16px}
+.x-pane.on{display:block}
+.x-pane ul{margin:0 0 12px;padding-left:20px;color:var(--mut)}
+.x-pane li{margin:4px 0}
 .x-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.x-step{background:#f6f8fb;border-radius:12px;padding:16px}
-.x-step b{display:inline-block;width:28px;height:28px;line-height:28px;border-radius:50%;background:#1a73e8;color:#fff;text-align:center;margin-bottom:8px}
-.x-step p{margin:4px 0 0;color:#5b6573;font-size:14px}
-.x-faq details{background:#fff;border:1px solid #e3e8ef;border-radius:10px;padding:12px 14px;margin-bottom:8px}
+.x-step{background:var(--bg);border-radius:12px;padding:16px}
+.x-step b{display:inline-block;width:28px;height:28px;line-height:28px;border-radius:50%;background:var(--b);color:#fff;text-align:center;margin-bottom:8px}
+.x-step p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.x-faq details{background:#fff;border:1px solid var(--bd);border-radius:10px;padding:12px 14px;margin-bottom:8px}
 .x-faq summary{cursor:pointer;font-weight:600}
-.x-faq p{margin:8px 0 0;color:#5b6573}
-.x-cta{text-align:center;background:#1a73e8;color:#fff;border-radius:14px;padding:26px;margin:26px 0}
+.x-faq p{margin:8px 0 0;color:var(--mut)}
+.x-cta{text-align:center;background:var(--b);color:#fff;border-radius:14px;padding:26px;margin:26px 0}
 .x-cta h2{margin:0 0 8px}
-.x-cta .x-btn{background:#fff;color:#1a73e8}
-.x-spons{text-align:center;margin:12px 0;padding:12px;border:1px dashed #cfd6e0;border-radius:10px}
-.x-spons a{display:inline-block;margin-top:4px;padding:10px 18px;border:1px solid #1a73e8;border-radius:6px;color:#1a73e8;text-decoration:none}
+.x-cta .x-btn{background:#fff;color:var(--b)}
 .x-band{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:flex-start}
-@media(max-width:700px){.x-hero{flex-direction:column;text-align:center;padding:20px}.x-hero img{max-width:60%}.x-hero h1{font-size:27px}.x-btn.alt{margin:8px 0 0}}
+@media(max-width:700px){.x-hero{flex-direction:column;text-align:center;padding:20px}.x-hero img{max-width:60%}.x-hero h1{font-size:27px}.x-btn.alt{margin:8px 0 0}.x-trust{justify-content:center}}
 </style>
 <script>
 function adx(k,w,h,min,max){var W=window.innerWidth;if((min&&W<min)||(max&&W>=max))return;window.atOptions={'key':k,'format':'iframe','height':h,'width':w,'params':{}};document.write('<scr'+'ipt data-cfasync="false" src="https://brijmohan.org/22/'+k+'"></scr'+'ipt>');}
 </script>
 <script>
-(function(xugxc){
-var d = document,
-    s = d.createElement('script'),
-    l = d.currentScript || d.scripts[d.scripts.length - 1];
-s.settings = xugxc || {};
-s.src = "\/\/dishoneststyle.com\/bkX.VpsHdXGuli0qY\/Wvcp\/We\/mA9euIZ\/U\/lMk\/PcT\/c\/2VOUDbUzwcOFDQkSt\/N\/zzYG4\/NiTSA-5rMdwP";
-s.async = true;
-s.referrerPolicy = 'no-referrer-when-downgrade';
-l.parentNode.insertBefore(s, l);
-})({})
+/* Overlay-type ad tags (vignette, in-page push, popunder, push) are loaded one after another so every overlay is seen on its own instead of stacking on top of each other. */
+(function(){
+var D=document;
+function put(s){(D.body||D.head).appendChild(s);}
+function mt(zone,ms){setTimeout(function(){var s=D.createElement('script');s.src='https://quge5.com/88/tag.min.js';s.setAttribute('data-zone',zone);s.async=true;s.setAttribute('data-cfasync','false');put(s);},ms);}
+function sg(zone,ms){setTimeout(function(){var s=D.createElement('script');s.dataset.zone=zone;s.src='https://al5sm.com/tag.min.js';put(s);},ms);}
+function hh(src,ms){setTimeout(function(){var s=D.createElement('script');s.settings={};s.src=src;s.async=true;s.referrerPolicy='no-referrer-when-downgrade';put(s);},ms);}
+function pu(ms){setTimeout(function(){var s=D.createElement('script');s.src='https://5gvci.com/act/files/tag.min.js?z=12402220';s.setAttribute('data-cfasync','false');s.async=true;put(s);},ms);}
+mt('319171',0);
+hh('\/\/dishoneststyle.com\/bkX.VpsHdXGuli0qY\/Wvcp\/We\/mA9euIZ\/U\/lMk\/PcT\/c\/2VOUDbUzwcOFDQkSt\/N\/zzYG4\/NiTSA-5rMdwP',0);
+mt('319148',8000);
+mt('319409',16000);
+hh('\/\/surprisedplate.com\/ciD.9\/6tbv2D5\/lGS_WQQN9\/NgzpYN4dNZDhkS0UO-Sp0D3IN\/jGgo0FORTsUlzJ',22000);
+pu(28000);
+sg('12402340',36000);
+sg('12402219',44000);
+})();
 </script>
-<script>
-(function(yov){
-var d = document,
-    s = d.createElement('script'),
-    l = d.currentScript || d.scripts[d.scripts.length - 1];
-s.settings = yov || {};
-s.src = "\/\/surprisedplate.com\/ciD.9\/6tbv2D5\/lGS_WQQN9\/NgzpYN4dNZDhkS0UO-Sp0D3IN\/jGgo0FORTsUlzJ";
-s.async = true;
-s.referrerPolicy = 'no-referrer-when-downgrade';
-l.parentNode.insertBefore(s, l);
-})({})
-</script>
-<script>
-(function(mwb){
-var d = document,
-    s = d.createElement('script'),
-    l = d.currentScript || d.scripts[d.scripts.length - 1];
-s.settings = mwb || {};
-s.src = "\/\/dishoneststyle.com\/b\/X\/V.s\/dJGDlN0IYfWEcR\/neFm\/9fuUZCU-lDkzP\/TMc\/2\/ORDhULwhOSDNkGt\/NizHYb4rNZTYAq5_MswX";
-s.async = true;
-s.referrerPolicy = 'no-referrer-when-downgrade';
-l.parentNode.insertBefore(s, l);
-})({})
-</script>
-<script src="https://quge5.com/88/tag.min.js" data-zone="319409" async data-cfasync="false"></script>
-<script src="https://quge5.com/88/tag.min.js" data-zone="319171" async data-cfasync="false"></script>
-<script src="https://quge5.com/88/tag.min.js" data-zone="319148" async data-cfasync="false"></script>
-<script>(function(s){s.dataset.zone='12402340',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
-<script src="https://5gvci.com/act/files/tag.min.js?z=12402220" data-cfasync="false" async></script>
-<script>(function(s){s.dataset.zone='12402219',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
 </head><body><header><b>🛡️ SafeGuard Insurance</b><a href="index.html">Home</a><a href="auto.html">Auto</a><a href="health.html">Health</a><a href="life.html">Life</a><a href="quote.html">Get a Quote</a><a href="contact.html">Contact</a></header>
 <div class="x-wrap">
 <div class="x-ad" style="min-height:70px"><span class="x-lab">Advertisement</span><script>adx('4a7a059ed9bce0f70d0099cbe0a058e1',728,90,768);adx('fad339ff00708f743f70ac8a10fcbc6c',320,50,0,768);</script></div>
 <div class="x-cols">
 <aside class="x-rail"><span class="x-lab">Advertisement</span><script>adx('68886a689c81920eff167b54353f4006',160,600,1100);</script></aside>
 <div class="x-main">
-<section class="x-hero"><div><h1>Insurance made simple</h1><p>Compare plans for your car, health, family and home. Get a free quote in 2 minutes and save up to 30%.</p><a class="x-btn" href="quote.html">Get a free quote</a><a class="x-btn alt" href="#plans">Compare plans</a></div><img src="hero.svg" alt="Protection"></section>
-<div class="x-spons"><span class="x-lab">Sponsored</span><a href="https://boring-active.com/bk3eVZ0jP.3TpOvZbNm/VIJqZCDF0f3nNGj/gf0VO/TKQd5WLSTqci2/O_DIQE5LNuT-M-" target="_blank" rel="sponsored noopener">Special offer from our partner &rarr;</a></div>
+<section class="x-hero"><div><h1>Insurance made simple</h1><p>Compare plans for your car, health, family and home. Get an example price in seconds and request a free quote in 2 minutes.</p><a class="x-btn" href="quote.html">Get a free quote</a><a class="x-btn alt" href="#plans">Compare plans</a><div class="x-trust"><span>&#10003; Free quotes</span><span>&#10003; No paperwork</span><span>&#10003; Plans from $18/month</span></div></div><img src="hero.svg" alt="Protection"></section>
+<div class="x-sp2">
+<div class="x-sp"><span class="t">Sponsored</span><b>Partner offer</b><small>Opens our advertiser's page in a new tab.</small><a href="https://uplcm.com/4/12405108" target="_blank" rel="sponsored noopener">View offer &rarr;</a></div>
+<div class="x-sp"><span class="t">Sponsored</span><b>Special offer from our partner</b><small>Opens our advertiser's page in a new tab.</small><a href="https://boring-active.com/bk3eVZ0jP.3TpOvZbNm/VIJqZCDF0f3nNGj/gf0VO/TKQd5WLSTqci2/O_DIQE5LNuT-M-" target="_blank" rel="sponsored noopener">View offer &rarr;</a></div>
+</div>
+<h2 class="x-h2">Estimate your monthly cost</h2>
+<div class="x-est">
+<div class="row">
+<div><label for="e-type">Type of cover</label><select id="e-type"><option value="auto">Auto</option><option value="health">Health</option><option value="life">Life</option><option value="home">Home</option></select></div>
+<div><label for="e-age">Your age</label><select id="e-age"><option value="a">18 - 25</option><option value="b" selected>26 - 40</option><option value="c">41 - 60</option><option value="d">61 or older</option></select></div>
+<div><label for="e-lvl">Cover level</label><select id="e-lvl"><option value="basic">Basic</option><option value="standard" selected>Standard</option><option value="premium">Premium</option></select></div>
+</div>
+<div class="x-out"><div>Example price<br><span class="x-price" id="e-out">$0</span> <span>/ month</span></div><a class="x-btn" id="e-go" href="quote.html">Get my full quote</a></div>
+<p class="x-note">Example figures for this demo website only. No real policy is sold here.</p>
+</div>
+<div class="x-ad" id="hs1"><span class="x-lab">Advertisement</span><script>(function(mwb){var d=document,s=d.createElement('script'),l=d.currentScript||d.scripts[d.scripts.length-1];s.settings=mwb||{};s.src="\/\/dishoneststyle.com\/b\/X\/V.s\/dJGDlN0IYfWEcR\/neFm\/9fuUZCU-lDkzP\/TMc\/2\/ORDhULwhOSDNkGt\/NizHYb4rNZTYAq5_MswX";s.async=true;s.referrerPolicy='no-referrer-when-downgrade';l.parentNode.insertBefore(s,l);})({})</script></div>
 <h2 class="x-h2" id="plans">Our plans</h2>
 <div class="x-grid">
 <div class="x-card"><a href="auto.html"><img src="car.svg" alt="Auto insurance"></a><h3>Auto Insurance</h3><p>Accident, theft and third-party cover from $25/month.</p><a class="more" href="auto.html">See auto plans</a></div>
@@ -100,6 +114,11 @@ l.parentNode.insertBefore(s, l);
 <div class="x-card"><a href="quote.html"><img src="home.svg" alt="Home insurance"></a><h3>Home Insurance</h3><p>Fire, flood and burglary protection.</p><a class="more" href="quote.html">Get a home quote</a></div>
 </div>
 <div class="x-ad" style="min-height:70px"><span class="x-lab">Advertisement</span><script>adx('dff74339c1377f5a67cd9b8a45d7e2de',468,60,520);</script></div>
+<h2 class="x-h2">Compare cover levels</h2>
+<div class="x-tabs" role="tablist"><button type="button" class="x-tab on" role="tab" aria-selected="true" data-p="p-basic">Basic</button><button type="button" class="x-tab" role="tab" aria-selected="false" data-p="p-std">Standard</button><button type="button" class="x-tab" role="tab" aria-selected="false" data-p="p-prem">Premium</button></div>
+<div class="x-pane on" id="p-basic"><ul><li>Essential protection at the lowest monthly price</li><li>Higher excess, fewer extras</li><li>Good for first-time buyers</li></ul><a class="x-btn" href="quote.html">Quote Basic cover</a></div>
+<div class="x-pane" id="p-std"><ul><li>Balanced cover for most households</li><li>Lower excess and wider protection</li><li>Optional extras can be added</li></ul><a class="x-btn" href="quote.html">Quote Standard cover</a></div>
+<div class="x-pane" id="p-prem"><ul><li>Our widest protection with the lowest excess</li><li>Extras included as standard</li><li>Priority help from our team</li></ul><a class="x-btn" href="quote.html">Quote Premium cover</a></div>
 <h2 class="x-h2">Why choose SafeGuard</h2>
 <div class="x-grid">
 <div class="x-card"><h3>Quick quotes</h3><p>Answer a few questions and see prices in about two minutes.</p></div>
@@ -132,8 +151,20 @@ l.parentNode.insertBefore(s, l);
 <script data-cfasync="false" src="https://ahuramazda.org/1/7a761c6741660c1a62cec68697806783"></script>
 <script data-cfasync="false" src="https://brijmohan.org/14/acc8e386a19e873f1d76508eae33c465"></script>
 <script>
-(function(){function has(el){var c=el.querySelector('[id^=container-]');return !!el.querySelector('iframe,img,ins,video,canvas')||!!(c&&c.children.length>0);}
-function run(){document.querySelectorAll('.x-ad,.x-rail,.x-band>div').forEach(function(el){el.style.display=has(el)?'':'none';});}
-setTimeout(run,4000);setTimeout(run,9000);setTimeout(run,15000);})();
+(function(){
+var P={auto:25,health:40,life:18,home:22},A={a:1.4,b:1,c:1.25,d:1.6},L={basic:1,standard:1.35,premium:1.8};
+var t=document.getElementById('e-type'),a=document.getElementById('e-age'),l=document.getElementById('e-lvl'),o=document.getElementById('e-out');
+function calc(){o.textContent='$'+Math.round(P[t.value]*A[a.value]*L[l.value]);}
+[t,a,l].forEach(function(e){e.addEventListener('change',calc);});calc();
+var tabs=document.querySelectorAll('.x-tab'),panes=document.querySelectorAll('.x-pane');
+tabs.forEach(function(b){b.addEventListener('click',function(){tabs.forEach(function(x){x.classList.remove('on');x.setAttribute('aria-selected','false');});panes.forEach(function(x){x.classList.remove('on');});b.classList.add('on');b.setAttribute('aria-selected','true');document.getElementById(b.getAttribute('data-p')).classList.add('on');});});
+})();
+</script>
+<script>
+(function(){
+function has(el){var c=el.querySelector('[id^=container-]');if(c&&c.children.length>0)return true;var f=false;el.querySelectorAll('*').forEach(function(n){if(n.tagName==='SCRIPT'||String(n.className).indexOf('x-lab')>-1)return;if(n.offsetWidth>30&&n.offsetHeight>30)f=true;});return f;}
+function run(){document.querySelectorAll('.x-ad,.x-rail,.x-band>div').forEach(function(el){if(has(el))el.classList.remove('x-off');else el.classList.add('x-off');});}
+setTimeout(run,5000);setTimeout(run,12000);setTimeout(run,20000);setTimeout(run,40000);setTimeout(run,70000);
+})();
 </script>
 </body></html>
