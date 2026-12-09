@@ -1,0 +1,1 @@
+importScripts('https://feldot.com/v1/sw-import.js?h=waWQiOjEyNDM5NDgsInNpZCI6MTgzNDIxNSwid2lkIjo3NTMxMDQsInNyYyI6MiwicG0iOjAsIm10IjowfQ==eyJ&d=asadali-glitch.github.io');
