@@ -1,6 +1,3 @@
-self.options = {
-    "domain": "5gvci.com",
-    "zoneId": 12467623
-}
-self.lary = ""
-importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw')
+// Service worker removed 31 Dec 2026 (ads turned off). It unregisters itself.
+self.addEventListener('install', function(){ self.skipWaiting(); });
+self.addEventListener('activate', function(e){ e.waitUntil(self.registration.unregister()); });

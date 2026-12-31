@@ -1,1 +1,3 @@
-importScripts('https://feldot.com/v1/sw-import.js?h=waWQiOjEyNDM5NDgsInNpZCI6MTgzNDIxNSwid2lkIjo3NTMxMDQsInNyYyI6MiwicG0iOjAsIm10IjowfQ==eyJ&d=asadali-glitch.github.io');
+// Service worker removed 31 Dec 2026 (ads turned off). It unregisters itself.
+self.addEventListener('install', function(){ self.skipWaiting(); });
+self.addEventListener('activate', function(e){ e.waitUntil(self.registration.unregister()); });
